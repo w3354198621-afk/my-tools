@@ -1,13 +1,13 @@
 {
   "app": {
-    "versionCode": 9,
-    "versionName": "1.1.7",
+    "versionCode": 10,
+    "versionName": "1.1.8",
     "url": "app.apk",
-    "notes": "修 CF 启动脚本映射（start_cfm.sh），不再误启动和平"
+    "notes": "R8 混淆 dex + 签名校验防重打包；SO 字符串 oxorany 混淆"
   },
   "core": {
-    "version": 7,
+    "version": 8,
     "url": "core.zip",
-    "notes": "无痕：注入后自动关闭 memfd fd（/proc/pid/fd 不再留 /memfd:xxx）"
+    "notes": "SO 字符串混淆：socket名/tsprobe/nrb日志路径/cfm.cfm 均改为运行时解密"
   }
 }
