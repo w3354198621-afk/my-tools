@@ -6,8 +6,8 @@
     "notes": "修 CF 启动脚本映射（start_cfm.sh），不再误启动和平"
   },
   "core": {
-    "version": 6,
+    "version": 7,
     "url": "core.zip",
-    "notes": "修复 CFM 触摸（rd_touch_t 字段顺序与 daemon 对齐）+ 恢复 GImGui→G_lctx 字符串隐藏 + start_cfm.sh 启动 Activity 修正"
+    "notes": "无痕：注入后自动关闭 memfd fd（/proc/pid/fd 不再留 /memfd:xxx）"
   }
 }
