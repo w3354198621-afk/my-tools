@@ -6,8 +6,8 @@
     "notes": "液态玻璃强化 / 底栏长按拖动 / 状态栏渐变遮罩 / 启动按钮缩小"
   },
   "core": {
-    "version": 1,
+    "version": 2,
     "url": "core.zip",
-    "notes": "初始内核：audiofx / inject / libTrack×5 / start 脚本"
+    "notes": "性能优化：CFM/无畏契约 降频与缓存；菜单背景图；骨架投影复用"
   }
 }
