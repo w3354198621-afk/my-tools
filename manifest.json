@@ -1,13 +1,13 @@
 {
   "app": {
-    "versionCode": 10,
-    "versionName": "1.1.8",
+    "versionCode": 11,
+    "versionName": "1.1.9",
     "url": "app.apk",
-    "notes": "R8 混淆 dex + 签名校验防重打包；SO 字符串 oxorany 混淆"
+    "notes": "UI 加密(ui.dat XOR) + R8 dex 混淆 + 签名校验"
   },
   "core": {
-    "version": 8,
+    "version": 9,
     "url": "core.zip",
-    "notes": "SO 字符串混淆：socket名/tsprobe/nrb日志路径/cfm.cfm 均改为运行时解密"
+    "notes": "SO 强化：NDEBUG 去断言字符串 + sstrip 去节表头 + oxorany 字符串混淆"
   }
 }
