@@ -1,0 +1,13 @@
+{
+  "app": {
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "url": "app.apk",
+    "notes": "云端更新测试版本"
+  },
+  "core": {
+    "version": 1,
+    "url": "core.zip",
+    "notes": "初始内核：audiofx / inject / libTrack×5 / start 脚本"
+  }
+}
