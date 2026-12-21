@@ -1,9 +1,9 @@
 {
   "app": {
-    "versionCode": 7,
-    "versionName": "1.1.5",
+    "versionCode": 8,
+    "versionName": "1.1.6",
     "url": "app.apk",
-    "notes": "液态玻璃强化 / 底栏长按拖动 / 状态栏渐变遮罩 / 启动按钮缩小"
+    "notes": "文案：下载内核 → 下载Y追踪 / 本机·云端Y追踪 / 组件"
   },
   "core": {
     "version": 2,
