@@ -6,8 +6,8 @@
     "notes": "修 CF 启动脚本映射（start_cfm.sh），不再误启动和平"
   },
   "core": {
-    "version": 4,
+    "version": 6,
     "url": "core.zip",
-    "notes": "删除和平瞄准页「函数追踪 = 写全套…」提示文字"
+    "notes": "修复 CFM 触摸（rd_touch_t 字段顺序与 daemon 对齐）+ 恢复 GImGui→G_lctx 字符串隐藏 + start_cfm.sh 启动 Activity 修正"
   }
 }
