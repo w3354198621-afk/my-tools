@@ -6,8 +6,8 @@
     "notes": "UI 加密(ui.dat XOR) + R8 dex 混淆 + 签名校验"
   },
   "core": {
-    "version": 9,
+    "version": 10,
     "url": "core.zip",
-    "notes": "SO 强化：NDEBUG 去断言字符串 + sstrip 去节表头 + oxorany 字符串混淆"
+    "notes": "amice：字符串加密 + 5 个关键函数 VMP 虚拟化（cfm_update/cfm_w2s/val_aimbot_update/子弹追踪_每帧/接口_计算）"
   }
 }
