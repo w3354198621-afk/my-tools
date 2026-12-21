@@ -1,9 +1,9 @@
 {
   "app": {
-    "versionCode": 2,
-    "versionName": "1.1.0",
+    "versionCode": 7,
+    "versionName": "1.1.5",
     "url": "app.apk",
-    "notes": "云端更新测试版本"
+    "notes": "液态玻璃强化 / 底栏长按拖动 / 状态栏渐变遮罩 / 启动按钮缩小"
   },
   "core": {
     "version": 1,
