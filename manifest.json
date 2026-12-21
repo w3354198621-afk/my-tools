@@ -1,13 +1,13 @@
 {
   "app": {
-    "versionCode": 8,
-    "versionName": "1.1.6",
+    "versionCode": 9,
+    "versionName": "1.1.7",
     "url": "app.apk",
-    "notes": "文案：下载内核 → 下载Y追踪 / 本机·云端Y追踪 / 组件"
+    "notes": "修 CF 启动脚本映射（start_cfm.sh），不再误启动和平"
   },
   "core": {
-    "version": 3,
+    "version": 4,
     "url": "core.zip",
-    "notes": "修复菜单背景图串图（纹理槽位持久化，不再随字体图集变化错位）"
+    "notes": "删除和平瞄准页「函数追踪 = 写全套…」提示文字"
   }
 }
