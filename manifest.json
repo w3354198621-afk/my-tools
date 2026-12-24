@@ -3,7 +3,7 @@
     "versionCode": 1,
     "versionName": "1.0",
     "url": "app.apk",
-    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动，未加载驱动禁止注入；内置全部游戏图标；路径迁移到 /data/Ytrack/track"
+    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动，未加载驱动禁止注入；内核无痕注入(kinject)；单文件包 kdrv.sh / inject.sh；内置全部游戏图标；路径 /data/Ytrack/track"
   },
   "core": {
     "version": 10,
