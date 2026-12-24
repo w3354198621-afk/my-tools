@@ -1,14 +1,14 @@
 {
   "app": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
+    "versionCode": 3,
+    "versionName": "1.0.2",
     "url": "app.apk",
-    "notes": "v1.0.1：假坐标过滤（无畏契约同款：8帧确认 + 跳变120cm需20帧确认）；假帧用稳定锚点+骨骼缓存绘制；掩体判断/方框可见色稳定；自瞄/掩体漏打/追踪全部走稳定骨骼"
+    "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 2,
+    "version": 3,
     "url": "core.zip",
-    "notes": "v1.0.1：假坐标过滤（Actor坐标状态机 + 骨骼锚点>3m判假 + 骨骼/偏移缓存）；方框可见掩码只信可信帧；掩体LOS缓存；取瞄准点/掩体漏打/开火对齐全部用稳定骨骼"
+    "notes": "v1.0.2：世界坐标锚点(载具/attach)、空骨骼默认偏移兜底(跳伞)、逐骨锚点校验、LRU槽位回收；内置设备调度(kinject 守护, glob-free 探测全机型)；可见掩码/掩体LOS稳定；取瞄准点/漏打/开火对齐稳定骨骼"
   },
   "driver": {
     "url": "kdrv.sh",
