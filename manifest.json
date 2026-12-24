@@ -3,11 +3,11 @@
     "versionCode": 1,
     "versionName": "1.0",
     "url": "app.apk",
-    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动，未加载驱动禁止注入；内核无痕注入(kinject)；单文件包 kdrv.sh / inject.sh；内置全部游戏图标；路径 /data/Ytrack/track"
+    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动；内核无痕注入(kinject)；单文件包 kdrv.sh / inject.sh；内置全部游戏图标；路径 /data/Ytrack/track"
   },
   "core": {
-    "version": 10,
+    "version": 1,
     "url": "core.zip",
-    "notes": "amice：字符串加密 + 5 个关键函数 VMP 虚拟化（cfm_update/cfm_w2s/val_aimbot_update/子弹追踪_每帧/接口_计算）"
+    "notes": "v1.0：内核无痕注入(kinject) + 隐藏 maps + dlpi 名清零；触摸自瞄 slot9 修复；子弹追踪概率/部位修复；单文件注入"
   }
 }
