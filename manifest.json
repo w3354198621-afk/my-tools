@@ -3,12 +3,12 @@
     "versionCode": 1,
     "versionName": "1.0",
     "url": "app.apk",
-    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动；内核无痕注入(kinject)；单文件包 kdrv.sh / inject.sh；内置全部游戏图标；路径 /data/Ytrack/track"
+    "notes": "v1.0：-M mount-master 修复 APK 启动 dlopen not found；长 su 保住 start.sh；驱动自愈；内核无痕注入；单文件包 kdrv.sh / inject.sh；内置图标"
   },
   "core": {
     "version": 1,
     "url": "core.zip",
-    "notes": "v1.0：内核无痕注入(kinject) + 隐藏 maps + dlpi 名清零 + solist 摘链；触摸自瞄 slot9 修复；子弹追踪概率/部位修复；单文件注入"
+    "notes": "v1.0：dlopen 失败不崩(守卫) + caller_addr 取 libUE4 + su -M；内核无痕注入；触摸 slot9；子弹追踪概率/部位"
   },
   "driver": {
     "url": "kdrv.sh",
