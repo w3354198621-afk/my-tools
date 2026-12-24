@@ -8,7 +8,7 @@
   "core": {
     "version": 1,
     "url": "core.zip",
-    "notes": "v1.0：dlopen 失败不崩(守卫) + caller_addr 取 libUE4 + su -M；内核无痕注入；触摸 slot9；子弹追踪概率/部位"
+    "notes": "v1.0：dlopen 失败不崩(守卫) + caller_addr 取 libUE4 + su -M；内核无痕注入；触摸 slot9；子弹追踪概率/部位；假坐标过滤(8帧确认/跳变20帧/头根3m)"
   },
   "driver": {
     "url": "kdrv.sh",
