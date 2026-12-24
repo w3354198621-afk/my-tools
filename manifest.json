@@ -1,9 +1,9 @@
 {
   "app": {
-    "versionCode": 12,
-    "versionName": "1.2.0",
+    "versionCode": 1,
+    "versionName": "1.0",
     "url": "app.apk",
-    "notes": "新增：设置页「退出内核」按钮"
+    "notes": "v1.0：新增 驱动页/日志页；注入前检测驱动，未加载驱动禁止注入；内置全部游戏图标；路径迁移到 /data/Ytrack/track"
   },
   "core": {
     "version": 10,
