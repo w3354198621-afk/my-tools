@@ -8,6 +8,10 @@
   "core": {
     "version": 1,
     "url": "core.zip",
-    "notes": "v1.0：内核无痕注入(kinject) + 隐藏 maps + dlpi 名清零；触摸自瞄 slot9 修复；子弹追踪概率/部位修复；单文件注入"
+    "notes": "v1.0：内核无痕注入(kinject) + 隐藏 maps + dlpi 名清零 + solist 摘链；触摸自瞄 slot9 修复；子弹追踪概率/部位修复；单文件注入"
+  },
+  "driver": {
+    "url": "kdrv.sh",
+    "notes": "单文件内核驱动包 kdrv.sh（内置多内核版本 ko）"
   }
 }
