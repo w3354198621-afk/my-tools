@@ -1,14 +1,14 @@
 {
   "app": {
-    "versionCode": 1,
-    "versionName": "1.0",
+    "versionCode": 2,
+    "versionName": "1.0.1",
     "url": "app.apk",
-    "notes": "v1.0：-M mount-master 修复 APK 启动 dlopen not found；长 su 保住 start.sh；驱动自愈；内核无痕注入；单文件包 kdrv.sh / inject.sh；内置图标"
+    "notes": "v1.0.1：假坐标过滤（无畏契约同款：8帧确认 + 跳变120cm需20帧确认）；假帧用稳定锚点+骨骼缓存绘制；掩体判断/方框可见色稳定；自瞄/掩体漏打/追踪全部走稳定骨骼"
   },
   "core": {
-    "version": 1,
+    "version": 2,
     "url": "core.zip",
-    "notes": "v1.0：dlopen 失败不崩(守卫) + caller_addr 取 libUE4 + su -M；内核无痕注入；触摸 slot9；子弹追踪概率/部位；假坐标过滤(无畏契约同款: Actor坐标 8帧/20帧确认)"
+    "notes": "v1.0.1：假坐标过滤（Actor坐标状态机 + 骨骼锚点>3m判假 + 骨骼/偏移缓存）；方框可见掩码只信可信帧；掩体LOS缓存；取瞄准点/掩体漏打/开火对齐全部用稳定骨骼"
   },
   "driver": {
     "url": "kdrv.sh",
