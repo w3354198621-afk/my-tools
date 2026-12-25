@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 15,
+    "version": 16,
     "url": "core.zip",
-    "notes": "v1.0.5：全静默版(-DNRB_LOG_ON=0 -DNRB_CRASH_LOG=0，nrb.log/nrb_crash.log 都不写)；PTE+UXN 无痕开火追踪(内核追踪/按发概率)；幽灵内存0x3000 VMA；掩体漏打；超体绘制(技能位移2帧确认+骨骼一致性门)；7内核驱动(5.4/5.10/5.15/6.1/6.6/6.12/6.18)+驱动隐藏；菜单 自瞄/追踪 分页"
+    "notes": "v1.0.6：修菜单卡死——渲染线程 SIGSEGV 熔断(11次)后不再直接退出, 而是重置计数+重建ImGui继续渲染(连续3轮熔断才放弃); 其余同 v1.0.5(全静默/DBN+UXN/超体/7内核驱动/隐藏)"
   },
   "driver": {
     "url": "kdrv.sh",
