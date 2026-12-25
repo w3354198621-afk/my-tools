@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 22,
+    "version": 23,
     "url": "core.zip",
-    "notes": "v1.0.12：断点版(HWBP)；PTE/UXN/DBI/幽灵内存全删；kdrv 加 hw_break_get 屏蔽(ptrace读调试寄存器清0)；CPU/GPU 信息隐藏(cpuinfo/gpu_model/soc); 重打 kdrv.sh(新6.1 ko)"
+    "notes": "v1.0.13：v1.0.12 + /dev/kdrv fd 不常驻(用一次开一次/用完即关; /proc/self/fd 不再有 kdrv)"
   },
   "driver": {
     "url": "kdrv.sh",
