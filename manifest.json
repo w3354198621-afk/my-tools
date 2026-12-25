@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 10,
+    "version": 11,
     "url": "core.zip",
-    "notes": "v1.0.3：PTE+UXN 无痕开火 hook（内核追踪、按发概率）；幽灵内存(无残留VMA)；掩体漏打 LOS；7 内核版本驱动适配(5.4/5.10/5.15/6.1/6.6/6.12/6.18)；驱动隐藏(module/sysfs/getdents)；菜单 自瞄/追踪 分页；v5: 静默编译(-DNRB_LOG_ON=0) 不写 nrb.log/nrb_crash.log 明文日志；v6: 修 UXN 路由槽跨进程累积(安装前清旧槽) + 崩溃记录单独开关；v7: 崩溃记录加 UXN 页/ghost地址+pc指令字诊断；v8: 超体技能位移放宽(120cm-30m 2帧确认, 首见2帧)；v9: 骨骼一致性门(假坐标不再被收成锚点/'遁地')；v10: 回退0x3000 VMA占位(修 ghost 页被 mmap 覆盖→SIGILL)"
+    "notes": "v1.0.3：PTE+UXN 无痕开火 hook（内核追踪、按发概率）；幽灵内存(无残留VMA)；掩体漏打 LOS；7 内核版本驱动适配(5.4/5.10/5.15/6.1/6.6/6.12/6.18)；驱动隐藏(module/sysfs/getdents)；菜单 自瞄/追踪 分页；v5: 静默编译(-DNRB_LOG_ON=0) 不写 nrb.log/nrb_crash.log 明文日志；v6: 修 UXN 路由槽跨进程累积(安装前清旧槽) + 崩溃记录单独开关；v7: 崩溃记录加 UXN 页/ghost地址+pc指令字诊断；v8: 超体技能位移放宽(120cm-30m 2帧确认, 首见2帧)；v9: 骨骼一致性门(假坐标不再被收成锚点/'遁地')；v10: 回退0x3000 VMA占位(修 ghost 页被 mmap 覆盖→SIGILL)；v11: 修 dispatch 还原/重打入口竞态(自旋锁+窗口期清UXN)"
   },
   "driver": {
     "url": "kdrv.sh",
