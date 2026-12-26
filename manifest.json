@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 25,
+    "version": 26,
     "url": "core.zip",
-    "notes": "v1.0.15：菜单去掉自瞄页(自动瞄准强制关)，自瞄圈大小/显示自瞄圈挪到追踪页；tab 重排 绘制/追踪/功能/扩展/设置"
+    "notes": "v1.0.16：非渲染线程信号改回链旧(ACE)handler再tgkill(兼容ACE主动异常探针)；LOS可见掩码缓存4→8帧(ProcessEvent减半)；含v1.0.15 去自瞄页+自瞄圈挪追踪页"
   },
   "driver": {
     "url": "kdrv.sh",
