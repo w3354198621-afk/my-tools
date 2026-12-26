@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 24,
+    "version": 25,
     "url": "core.zip",
-    "notes": "v1.0.14：7内核kdrv全部重编(去PTE/UXN/GHOST + 加hw_break_get屏蔽); kdrv.sh VER 20261225c"
+    "notes": "v1.0.15：菜单去掉自瞄页(自动瞄准强制关)，自瞄圈大小/显示自瞄圈挪到追踪页；tab 重排 绘制/追踪/功能/扩展/设置"
   },
   "driver": {
     "url": "kdrv.sh",
