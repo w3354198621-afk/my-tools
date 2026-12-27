@@ -8,7 +8,7 @@
   "core": {
     "version": 29,
     "url": "core.zip",
-    "notes": "v1.0.19：5个游戏统一用同一个 so（v52），修掉 cf/dfm/uam/val 还是旧构建的问题"
+    "notes": "v1.0.19：5个游戏统一 v52 so；CF 改无痕 kinject（start_cfm.sh + inject wrapper）"
   },
   "driver": {
     "url": "kdrv.sh",
