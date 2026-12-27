@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 27,
+    "version": 28,
     "url": "core.zip",
-    "notes": "v1.0.17：+ 抹 ELF 头(匿名可执行模块判据失效)；含 v1.0.16 信号链旧handler/LOS缓存8帧、v1.0.15 去自瞄页"
+    "notes": "v1.0.18：CFM(穿越火线)菜单换成和平同款——5 tab(绘制/追踪/功能/扩展/设置)、加菜单背景图、自瞄页内容改追踪页"
   },
   "driver": {
     "url": "kdrv.sh",
