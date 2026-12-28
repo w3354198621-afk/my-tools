@@ -1,14 +1,15 @@
 {
   "app": {
     "versionCode": 3,
-    "versionName": "1.0.2",
+    "versionName": "V1.0.2",
     "url": "app.apk",
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 40,
+    "version": "1.0.3",
     "url": "core.zip",
-    "notes": "v1.0.30：DobbyHook/shadowhook 全删；CF 子弹追踪+6个getter hook 全走 kdrv 硬件断点（bp_post 改返回值）"
+    "notes": "1.0.3：DobbyHook/shadowhook 全删；CF 子弹追踪+6个getter 全走 kdrv 硬件断点（互斥锁修重装竞态）；追踪概率每发独立抽签",
+    "versionName": "1.0.3"
   },
   "driver": {
     "url": "kdrv.sh",
