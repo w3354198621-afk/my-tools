@@ -6,9 +6,9 @@
     "notes": "v1.0.2：假坐标全套适配（坐车/跳伞/超体技能不再漏画；过滤表LRU回收防微闪）；内置性能调度（注入后自动 CPU performance / IO none / renice，游戏退出恢复，全机型自适应）"
   },
   "core": {
-    "version": 36,
+    "version": 37,
     "url": "core.zip",
-    "notes": "v1.0.26：CF 菜单 比例=和平(0.8377) + 滑入动画回来(val_wx/val_px) + 高度自适应内容(AlwaysAutoResize)"
+    "notes": "v1.0.27：CF 菜单自量内容高度（各tab自适应）+ val滑入动画 + 352宽（和平比例0.8377）"
   },
   "driver": {
     "url": "kdrv.sh",
